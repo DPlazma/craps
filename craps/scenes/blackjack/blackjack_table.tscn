@@ -1,0 +1,97 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scenes/blackjack/blackjack_table.gd" id="1"]
+
+[node name="BlackjackTable" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+
+[node name="Felt" type="Control" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="SpotsContainer" type="Control" parent="Felt"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="DealerContainer" type="Control" parent="Felt"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="HUD" type="Control" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="PhaseLabel" type="Label" parent="HUD"]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 16.0
+offset_right = 400.0
+offset_bottom = 44.0
+theme_override_font_sizes/font_size = 20
+text = "Deal first card"
+
+[node name="FeedbackLabel" type="Label" parent="HUD"]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 48.0
+offset_right = 300.0
+offset_bottom = 72.0
+theme_override_colors/font_color = Color(0.8, 0.9, 0.7, 1)
+text = ""
+
+[node name="HandLabel" type="Label" parent="HUD"]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 76.0
+offset_right = 400.0
+offset_bottom = 100.0
+text = ""
+
+[node name="PotLabel" type="Label" parent="HUD"]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 100.0
+offset_right = 500.0
+offset_bottom = 124.0
+theme_override_colors/font_color = Color(0.75, 0.85, 1, 1)
+text = ""
+
+[node name="ContinueButton" type="Button" parent="HUD"]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -80.0
+offset_top = -60.0
+offset_right = 80.0
+offset_bottom = -20.0
+grow_horizontal = 2
+grow_vertical = 0
+text = "Continue"

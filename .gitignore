@@ -1,0 +1,10 @@
+# Godot editor binary (download separately)
+Godot_*.x86_64
+Godot_*.exe
+Godot_*.app/
+
+.godot/
+*.translation
+export_presets.cfg
+*.tmp
+.DS_Store
