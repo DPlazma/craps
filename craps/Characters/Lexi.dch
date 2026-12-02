@@ -1,0 +1,15 @@
+{
+"@path": "res://addons/dialogic/Resources/character.gd",
+"@subpath": NodePath(""),
+&"_translation_id": "",
+&"color": Color(0.95, 0.7, 0.85, 1),
+&"custom_info": {},
+&"default_portrait": "",
+&"description": "Bar staff. Warm and camera-ready, always almost enough.",
+&"display_name": "Lexi",
+&"mirror": false,
+&"nicknames": [],
+&"offset": Vector2(0, 0),
+&"portraits": {},
+&"scale": 1.0
+}

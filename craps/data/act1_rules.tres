@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="Act1Rules" format=3 uid="uid://3neyqc4k4r45"]
+
+[ext_resource type="Script" uid="uid://dt22o4e8w5kgu" path="res://data/act1_rules.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+played_stint_indexes = PackedInt32Array(0, 3)
+roulette_stint_indexes = PackedInt32Array(0)

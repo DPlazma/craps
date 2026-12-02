@@ -1,0 +1,33 @@
+Elena: Hey, how's it going? Gimme a sec, just replying to my daughter..!
+- Everything alright?..
+	Elena: Yeah, she messaged me about homework..
+- It's a bit late..
+	Elena: Oh I know.. but it needs to be in for tomorrow!, so..
+Elena: She's convinced she knows algebra better than the syllabus. We're negotiating.
+- How old is she? | [affinity="2"]
+	Elena: Fifteen. Old enough to be certain about everything. Young enough to still need me.
+	- You're not old enough to have a 15 year old daughter!
+		Elena: Ha, thanks! I was young and dumb once, but I wouldn't change anything.
+		Elena: She can be a pain in the ass sometimes, but I love her.
+		- How old ARE you?, if you don't mind me asking..
+			Elena: Hmm.. how old do you think I am?
+			Player: Shit..
+			- 28?
+				Elena: 28?.. So I would have given birth at 13?..
+				Elena: Trying a bit too hard aren't we..
+			- 36? | [affinity="1"]
+				Elena: Ooo.. one year out! Not bad!
+			- 44?
+				Elena: Really..?
+		- That's nice, I don't think I could do it. Can hardly look after myself!
+		Elena: I wasn't ready, no one really is! You just, do what you think is right.
+	- Damn, how do you do it?
+		Elena: I don't think about it, just needs doing
+	- Who's with her?? Don't tell me she's home alone!
+		Elena: Like it's any of your business!
+		[end_timeline]
+- You always this calm? | [affinity="1"]
+	Elena: Ha ha, sure..
+Elena: Oh, I watched your table earlier. Sterling's a storm, but your hands stayed even.
+Elena: That's not nothing. Out here, steady beats flashy every time.
+Elena: I've got to run. But— good shift. Mean it.

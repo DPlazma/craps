@@ -81,6 +81,22 @@ offset_bottom = 124.0
 theme_override_colors/font_color = Color(0.75, 0.85, 1, 1)
 text = ""
 
+[node name="DealAnotherButton" type="Button" parent="HUD"]
+visible = false
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -250.0
+offset_top = -60.0
+offset_right = -10.0
+offset_bottom = -20.0
+grow_horizontal = 2
+grow_vertical = 0
+text = "Deal another"
+
 [node name="ContinueButton" type="Button" parent="HUD"]
 layout_mode = 1
 anchors_preset = 7
@@ -88,10 +104,10 @@ anchor_left = 0.5
 anchor_top = 1.0
 anchor_right = 0.5
 anchor_bottom = 1.0
-offset_left = -80.0
+offset_left = 10.0
 offset_top = -60.0
-offset_right = 80.0
+offset_right = 190.0
 offset_bottom = -20.0
 grow_horizontal = 2
 grow_vertical = 0
-text = "Continue"
+text = "End the stint"

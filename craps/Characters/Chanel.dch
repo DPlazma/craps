@@ -1,0 +1,15 @@
+{
+"@path": "res://addons/dialogic/Resources/character.gd",
+"@subpath": NodePath(""),
+&"_translation_id": "",
+&"color": Color(0.9, 0.8, 0.95, 1),
+&"custom_info": {},
+&"default_portrait": "",
+&"description": "Sterling's wife. Glittering, bored, and hunting something unrefined.",
+&"display_name": "Chanel",
+&"mirror": false,
+&"nicknames": [],
+&"offset": Vector2(0, 0),
+&"portraits": {},
+&"scale": 1.0
+}

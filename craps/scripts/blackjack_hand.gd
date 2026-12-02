@@ -72,3 +72,14 @@ func is_busted() -> bool:
 
 func is_blackjack() -> bool:
 	return card_ranks.size() == 2 and get_best_value() == 21
+
+
+## A pair, including any two ten-value cards.
+func is_splittable_pair() -> bool:
+	if card_ranks.size() != 2:
+		return false
+	var first := card_ranks[0]
+	var second := card_ranks[1]
+	if first == second:
+		return true
+	return first >= 10 and second >= 10
